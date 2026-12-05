@@ -4,6 +4,7 @@ An [MCP](https://modelcontextprotocol.io/) server that gives AI agents **signed 
 
 Read-only. No API key, no account, no wallet. It cannot place orders.
 
+[![subashmokshya/signalview-mcp MCP server](https://glama.ai/mcp/servers/subashmokshya/signalview-mcp/badges/score.svg)](https://glama.ai/mcp/servers/subashmokshya/signalview-mcp)
 [![Signalview Hyperliquid Signals MCP connector on Glama](https://glama.ai/mcp/connectors/xyz.signalview.www/signals/badges/score.svg)](https://glama.ai/mcp/connectors/xyz.signalview.www/signals)
 
 ## What an agent can do with it
@@ -64,6 +65,13 @@ Or run it from a clone:
 ```bash
 git clone https://github.com/subashmokshya/signalview-mcp
 node signalview-mcp/index.js
+```
+
+### 3. Docker
+
+```bash
+docker build -t signalview-mcp https://github.com/subashmokshya/signalview-mcp.git
+docker run -i --rm signalview-mcp
 ```
 
 ## How it works

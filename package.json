@@ -1,0 +1,14 @@
+{
+  "name": "signalview-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Signalview: signed Hyperliquid perp trading-signal calls with a verifiable live track record. Read-only, no API key.",
+  "license": "MIT",
+  "bin": { "signalview-mcp": "index.js" },
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["mcp", "model-context-protocol", "hyperliquid", "trading-signals", "perpetual-futures", "crypto", "ai-agents"],
+  "repository": { "type": "git", "url": "git+https://github.com/subashmokshya/signalview-mcp.git" },
+  "homepage": "https://www.signalview.xyz/hyperliquid-mcp-server"
+}

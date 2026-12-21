@@ -4,7 +4,7 @@
 // It is a thin bridge: every JSON-RPC message an MCP client writes to stdin is
 // forwarded to Signalview's hosted, read-only endpoint, and the reply is written
 // to stdout. No dependencies, no API key, no account. Nothing here can place an
-// order or touch a wallet; the six tools only read.
+// order or touch a wallet; the seven tools only read.
 //
 // Use this when your MCP client only speaks stdio. Clients that accept a remote
 // URL can connect to https://www.signalview.xyz/mcp directly and skip this.

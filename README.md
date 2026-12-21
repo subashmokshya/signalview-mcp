@@ -11,6 +11,7 @@ Read-only. No API key, no account, no wallet. It cannot place orders.
 
 | Tool | What it returns |
 |---|---|
+| `get_feed` | The whole market in a few hundred tokens: one line per market with the current action, entry, stop, target, whether it is still actionable, and that market's live record |
 | `get_call` | The current signed call for one market and timeframe: long, short or flat, with entry reference, stop loss, take profit and whether it is still actionable |
 | `get_ledger` | Past calls, newest first, each with its outcome (target hit, stopped out, superseded or expired) |
 | `get_track_record` | Win rate and returns of resolved calls. Live results, not backtests |

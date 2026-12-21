@@ -29,5 +29,5 @@ test("bridges initialize and tools/list to the hosted server", { skip: process.e
   assert.strictEqual(replies[0].id, 1);
   assert.strictEqual(replies[0].result.serverInfo.name, "signalview");
   const names = replies[1].result.tools.map((t) => t.name).sort();
-  assert.deepStrictEqual(names, ["get_call", "get_ledger", "get_signal", "get_track_record", "list_signals", "verify_call"]);
+  assert.deepStrictEqual(names, ["get_call", "get_feed", "get_ledger", "get_signal", "get_track_record", "list_signals", "verify_call"]);
 });

@@ -99,6 +99,7 @@ SKIP_LIVE=1 npm test
 
 ## Links
 
+- Starter agent that follows these calls on a paper account (Python): https://github.com/subashmokshya/signalview-agent-starter
 - Docs: <https://www.signalview.xyz/hyperliquid-mcp-server>
 - REST reference: <https://www.signalview.xyz/agent-api.md>
 - Official MCP registry name: `xyz.signalview.www/signals`

@@ -15,6 +15,7 @@ Read-only. No API key, no account, no wallet. It cannot place orders.
 | `get_call` | The current signed call for one market and timeframe: long, short or flat, with entry reference, stop loss, take profit and whether it is still actionable |
 | `get_ledger` | Past calls, newest first, each with its outcome (target hit, stopped out, superseded or expired) |
 | `get_track_record` | Win rate and returns of resolved calls. Live results, not backtests |
+| `get_scorecard` | The default model's whole live record by timeframe, before and after an assumed fee, losses included |
 | `verify_call` | A check of one call's hash, ed25519 signature and its link to the previous ledger entry |
 | `list_signals` | Published community signals with backtest metrics and live stats |
 | `get_signal` | The definition, backtest metrics and live stats of one signal |
@@ -113,7 +114,8 @@ SKIP_LIVE=1 npm test
 
 - Starter agent that follows these calls on a paper account (Python): https://github.com/subashmokshya/signalview-agent-starter
 - Docs: <https://www.signalview.xyz/hyperliquid-mcp-server>
-- REST reference: <https://www.signalview.xyz/agent-api.md>
+- REST, no key: `curl "https://www.signalview.xyz/v1/call?symbol=BTC&style=swing"` · reference: <https://www.signalview.xyz/agent-api.md> · OpenAPI: <https://www.signalview.xyz/openapi.json>
+- Guides: [signals REST API](https://www.signalview.xyz/blog/hyperliquid-trading-signals-api) · [verify the track record yourself](https://www.signalview.xyz/blog/verify-trading-signal-track-record) · [pay per call with x402](https://www.signalview.xyz/blog/x402-trading-signals)
 - Official MCP registry name: `xyz.signalview.www/signals`
 - Signal engine (open source): <https://github.com/mokshyaprotocol/signalview>
 

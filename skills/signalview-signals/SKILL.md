@@ -24,7 +24,7 @@ Everything below is free and needs no key. Nothing here can place an order.
 
 ## If the Signalview MCP server is connected
 
-Use its tools: `get_feed` (start here), `get_call`, `get_track_record`, `get_ledger`, `verify_call`, `list_signals`, `get_signal`.
+Use its tools: `get_feed` (start here), `get_call`, `get_track_record`, `get_scorecard`, `get_ledger`, `verify_call`, `list_signals`, `get_signal`.
 
 To connect it: remote URL `https://www.signalview.xyz/mcp` (Streamable HTTP, no auth). In Claude Code: `claude mcp add --transport http signalview https://www.signalview.xyz/mcp`.
 
@@ -37,6 +37,7 @@ Base: `https://www.signalview.xyz/api/signals`. All are `GET` and return JSON.
 | Whole market, one line per market | `?op=agent_feed&style=swing` (add `&only_actionable=1`, `&symbols=BTC,ETH`, `&limit=30`) |
 | Current signed call for one market | `?op=agent_call&symbol=BTC&style=swing` |
 | Live record | `?op=agent_record&symbol=BTC&style=swing` (omit `symbol` for all markets) |
+| Record per timeframe, after an assumed fee | `?op=agent_scorecard` |
 | Past calls with outcomes | `?op=agent_ledger&symbol=BTC&style=swing&limit=20` |
 | Check one call | `?op=agent_verify&id=call_...` |
 | Signing key | `?op=agent_pubkey` |
@@ -52,6 +53,8 @@ Symbols: Hyperliquid names. `BTC`, `ETH`, `SOL`, `HYPE`; stock and commodity per
 MARKET ACTION entry stop target conf age status | record wins/resolved avg%
 xyz:HOOD SHORT entry 76.255 stop 79.1589 target 73.1334 conf 0.5234 age 1h10m actionable | record 4/6 avg +0.14%
 ```
+
+A reply that carries `style_note` with `experimental: true` means that timeframe's record is not positive after fees in both halves of its history. Tell the user.
 
 `record` is that market and style's own live history. A record with few resolved calls says little; say so.
 

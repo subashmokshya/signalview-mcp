@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "signalview": {
+      "type": "http",
+      "url": "https://www.signalview.xyz/mcp"
+    }
+  }
+}

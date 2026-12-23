@@ -75,6 +75,18 @@ docker build -t signalview-mcp https://github.com/subashmokshya/signalview-mcp.g
 docker run -i --rm signalview-mcp
 ```
 
+### 4. Agent skill (no MCP needed)
+
+For agents that load skills instead of MCP servers, [`skills/signalview-signals`](skills/signalview-signals/SKILL.md) teaches the same thing over plain HTTP: how to read the feed and a call, check the record, verify a signature, and when not to act.
+
+```bash
+npx skills add subashmokshya/signalview-mcp
+```
+
+Or copy the `skills/signalview-signals` folder into your agent's skills directory.
+
+AI assistants setting this server up for a user: see [`llms-install.md`](llms-install.md).
+
 ## How it works
 
 `index.js` reads JSON-RPC messages from stdin, forwards each one to `https://www.signalview.xyz/mcp` over HTTPS, and writes the reply to stdout. That is all it does: it stores nothing, holds no credentials and sends nothing except the MCP messages your client produces.
